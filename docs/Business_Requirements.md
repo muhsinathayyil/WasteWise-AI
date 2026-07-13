@@ -6,12 +6,12 @@ WasteWise AI
 
 
 ## Vision
-
+Create an AI-powered operational intelligence platform that helps food-service businesses reduce waste, improve profitability, and make data-driven production decisions.
 
 
 ## Problem Statement
 
-
+Food-service businesses make daily production decisions with limited visibility into demand patterns, inventory utilization, and operational trends. This results in overproduction, food waste, lost revenue, inventory shortages, and reduced sustainability.
 
 ## Target Customers
 
@@ -35,7 +35,7 @@ WasteWise AI
 
 
 ## Primary Goals
-
+Help business mainatin an equilibrium in what they produce and the demand using AI 
 
 ## Functional Requirements
 
