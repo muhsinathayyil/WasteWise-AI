@@ -8,8 +8,8 @@ Stores information about each business using WasteWise AI.
 
 ### Columns
 
-restaurent_id 
-restaurent_name
+restaurant_id 
+restaurant_name
 business_type
 created_at
 
@@ -22,7 +22,7 @@ Stores information about each physical branch of a restaurant.
 ### Columns
 
 branch_id
-restaurent_id
+restaurant_id
 branch_name
 city
 country

@@ -1,20 +1,20 @@
-create table restaurents (
-    restaurent_id integer primary key,
-    restaurent_name varchar(100) not null,
+create table restaurants (
+    restaurant_id integer primary key,
+    restaurant_name varchar(100) not null,
     business_type varchar(50) not null,
     created_at timestamp not null default current_timestamp
 );
 
 create table branches (
     branch_id integer primary key,
-    restaurent_id integer not null,
+    restaurant_id integer not null,
     branch_name varchar(100) not null,
     city  varchar(100) not null,
     country varchar(100) not null,
     working_hours varchar(100) not null,
     created_at timestamp not null default current_timestamp,
-    foreign key (restaurent_id)
-         references restaurents(restaurent_id)
+    foreign key (restaurant_id)
+         references restaurants(restaurant_id)
 );
 
 CREATE TABLE menu_items (
@@ -94,7 +94,7 @@ CREATE TABLE inventory_usage (
 
     FOREIGN KEY (inventory_item_id)
         REFERENCES inventory_items(inventory_item_id),
-        
+
         FOREIGN KEY (production_id)
     REFERENCES production(production_id)
 );
