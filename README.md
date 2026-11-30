@@ -2,6 +2,8 @@
 
 **Demand forecasting and preparation planning to cut café food waste.**
 
+**[Try the live demo →](https://muhsina-thayyil.vercel.app/wastewise/)**
+
 Every morning a café decides how many croissants, muffins and sandwiches to prepare.
 Too many, and they're left over. Too few, and customers walk away. Recorded sales hide that
 second cost: a café that sold all 40 croissants never learns that 55 people wanted one.
@@ -22,6 +24,7 @@ preparation quantity, and works out the ingredients needed against current stock
 | Forecasting | Baselines, a 7-day moving average and a Random Forest | `src/wastewise/forecast.py`, `forecast_ml.py` |
 | Evaluation | Fair comparison on a 21-day holdout, plus preparation-buffer simulation | `src/wastewise/evaluate.py` → `docs/EVALUATION_RESULTS.md` |
 | Recommendation | Tomorrow's preparation plan and ingredient needs per branch | `src/wastewise/recommend.py` |
+| Web demo | Static dashboard over the exported results: plan, forecast check, buffer simulator, branch history | `src/wastewise/export_demo.py` → `demo/` |
 
 ![Entity relationship diagram](docs/WasteWise_AI_ERD.png)
 
