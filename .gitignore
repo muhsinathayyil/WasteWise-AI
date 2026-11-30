@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local secrets
+.env
+
+# Backups and superseded copies (kept on this laptop only)
+*_old.py
+wastewise_backup.db.db
+*.db-journal
+
+# Editor / OS
+.vscode/
+Thumbs.db
+desktop.ini
