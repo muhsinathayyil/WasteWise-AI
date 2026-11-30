@@ -1,0 +1,51 @@
+item_id,branch_id,item_name,category,selling_price,preparation_cost,is_active,created_at
+1,1,Cappuccino,Coffee,18,5.5,1,2026-07-24 09:15:58
+2,1,Latte,Coffee,19,6,1,2026-07-24 09:15:58
+3,1,Espresso,Coffee,12,3,1,2026-07-24 09:15:58
+4,1,Americano,Coffee,16,4.5,1,2026-07-24 09:15:58
+5,1,Mocha,Coffee,21,7,1,2026-07-24 09:15:58
+6,1,Croissant,Bakery,14,4,1,2026-07-24 09:15:58
+7,1,Blueberry Muffin,Bakery,15,5,1,2026-07-24 09:15:58
+8,1,Chocolate Brownie,Dessert,17,6,1,2026-07-24 09:15:58
+9,1,Chicken Sandwich,Sandwich,24,10,1,2026-07-24 09:15:58
+10,1,Iced Tea,Beverage,13,3.5,1,2026-07-24 09:15:58
+11,2,Cappuccino,Coffee,18,5.5,1,2026-07-24 09:15:58
+12,2,Latte,Coffee,19,6,1,2026-07-24 09:15:58
+13,2,Espresso,Coffee,12,3,1,2026-07-24 09:15:58
+14,2,Americano,Coffee,16,4.5,1,2026-07-24 09:15:58
+15,2,Mocha,Coffee,21,7,1,2026-07-24 09:15:58
+16,2,Croissant,Bakery,14,4,1,2026-07-24 09:15:58
+17,2,Blueberry Muffin,Bakery,15,5,1,2026-07-24 09:15:58
+18,2,Chocolate Brownie,Dessert,17,6,1,2026-07-24 09:15:58
+19,2,Chicken Sandwich,Sandwich,24,10,1,2026-07-24 09:15:58
+20,2,Iced Tea,Beverage,13,3.5,1,2026-07-24 09:15:58
+21,3,Cappuccino,Coffee,18,5.5,1,2026-07-24 09:15:58
+22,3,Latte,Coffee,19,6,1,2026-07-24 09:15:58
+23,3,Espresso,Coffee,12,3,1,2026-07-24 09:15:58
+24,3,Americano,Coffee,16,4.5,1,2026-07-24 09:15:58
+25,3,Mocha,Coffee,21,7,1,2026-07-24 09:15:58
+26,3,Croissant,Bakery,14,4,1,2026-07-24 09:15:58
+27,3,Blueberry Muffin,Bakery,15,5,1,2026-07-24 09:15:58
+28,3,Chocolate Brownie,Dessert,17,6,1,2026-07-24 09:15:58
+29,3,Chicken Sandwich,Sandwich,24,10,1,2026-07-24 09:15:58
+30,3,Iced Tea,Beverage,13,3.5,1,2026-07-24 09:15:58
+31,4,Cappuccino,Coffee,18,5.5,1,2026-07-24 09:15:58
+32,4,Latte,Coffee,19,6,1,2026-07-24 09:15:58
+33,4,Espresso,Coffee,12,3,1,2026-07-24 09:15:58
+34,4,Americano,Coffee,16,4.5,1,2026-07-24 09:15:58
+35,4,Mocha,Coffee,21,7,1,2026-07-24 09:15:59
+36,4,Croissant,Bakery,14,4,1,2026-07-24 09:15:59
+37,4,Blueberry Muffin,Bakery,15,5,1,2026-07-24 09:15:59
+38,4,Chocolate Brownie,Dessert,17,6,1,2026-07-24 09:15:59
+39,4,Chicken Sandwich,Sandwich,24,10,1,2026-07-24 09:15:59
+40,4,Iced Tea,Beverage,13,3.5,1,2026-07-24 09:15:59
+41,5,Cappuccino,Coffee,18,5.5,1,2026-07-24 09:15:59
+42,5,Latte,Coffee,19,6,1,2026-07-24 09:15:59
+43,5,Espresso,Coffee,12,3,1,2026-07-24 09:15:59
+44,5,Americano,Coffee,16,4.5,1,2026-07-24 09:15:59
+45,5,Mocha,Coffee,21,7,1,2026-07-24 09:15:59
+46,5,Croissant,Bakery,14,4,1,2026-07-24 09:15:59
+47,5,Blueberry Muffin,Bakery,15,5,1,2026-07-24 09:15:59
+48,5,Chocolate Brownie,Dessert,17,6,1,2026-07-24 09:15:59
+49,5,Chicken Sandwich,Sandwich,24,10,1,2026-07-24 09:15:59
+50,5,Iced Tea,Beverage,13,3.5,1,2026-07-24 09:15:59
